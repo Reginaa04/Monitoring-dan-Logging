@@ -1,0 +1,2 @@
+Model Serving Status: Active and Running Successfully.
+Endpoint: http://localhost:8000/predict
